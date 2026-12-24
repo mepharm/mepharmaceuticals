@@ -1,0 +1,11 @@
+# Old addresses that no longer have a page.
+# 302 (temporary) on purpose: browsers and Google won't hold on to these if you switch back.
+/jobs/*               /careers/   302
+/requisitions/*       /careers/   302
+/project/*            /careers/   302
+/tag/*                /careers/   302
+/tags/*               /careers/   302
+/author/*             /           302
+/authors/*            /           302
+/categories/*         /           302
+/publication_types/*  /           302
