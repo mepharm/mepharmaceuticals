@@ -1,4 +1,6 @@
 /* M.E. Pharmaceuticals. Brand blue #389EE5, link blue #186AB8 and text #2B2B2B come from the original site theme. */
+@font-face{font-family:Montserrat;src:url(/fonts/montserrat.woff2) format('woff2');font-weight:500 700;font-display:swap}
+@font-face{font-family:Roboto;src:url(/fonts/roboto.woff2) format('woff2');font-weight:400 700;font-display:swap}
 :root{--blue:#389EE5;--link:#186AB8;--text:#2B2B2B;--muted:#565B60;--line:#D9DDE1;--tint:#F4F6F8}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:100px}
@@ -124,7 +126,11 @@ a.more:hover::after,a:hover .more::after{transform:translateX(4px)}
 .site-footer li a{display:inline-block;padding:5px 0}
 .site-footer a{color:#E4E7EA;text-decoration:none}
 .site-footer a:hover{color:#fff;text-decoration:underline}
-.legal{margin-top:46px;padding-top:22px;border-top:1px solid #555A5E;font-size:15px}
+.prose{display:grid;gap:16px;max-width:860px;margin-left:max(0px,calc((100% - 1240px)/2))}
+.prose h2{font-size:23px;margin-top:20px}
+.prose ul{padding-left:22px;display:grid;gap:6px}
+.form-note{font-size:15px;color:var(--muted)}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;margin-top:46px;padding-top:22px;border-top:1px solid #555A5E;font-size:15px}
 
 @media (max-width:1180px){
 .site-header .wrap{min-height:72px}
